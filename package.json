@@ -1,0 +1,22 @@
+{
+  "name": "anandini-srivastava-portfolio",
+  "version": "1.0.0",
+  "description": "Premium, minimal portfolio website for Anandini Srivastava — Specialist Software Engineer, Educator, and Tech Community Builder. Built with Node.js, Express, HTML, CSS and JavaScript.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "nodejs",
+    "express",
+    "software-engineer",
+    "ai-automation"
+  ],
+  "author": "Anandini Srivastava",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
